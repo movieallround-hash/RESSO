@@ -1,0 +1,5 @@
+{
+  "name": "VibeStream - Social Music Player",
+  "description": "A social music streaming app similar to Resso, featuring real-time synced lyrics, user comments, a social feed for sharing music, and an AI-based recommendation system powered by Gemini. Experience music together with a modern UI, gradient backgrounds, and dark/light themes.",
+  "requestFramePermissions": []
+}
